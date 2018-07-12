@@ -9,8 +9,9 @@
         * `$ ls > lista.txt` will store a list of all files/folders from the current directory at lista.txt file
     * append (>>): appends the output from a program to the end of a file
 * The **cat** command is the most common way of showing a file's content and concatenating files (from where it got its name)
-    * `$ cat filename.txt` will display all content frmo filename.txt at the monitor
-    * `$ cat filename.txt | head -20` will display the first 20 lines of filename.txt (useful if filename.txt is too big)
-    * `$ cat filename.txt >> firstfile.txt` will append all content from filename.txt to the end of firstfile.txt
-    * `$ cat file1.txt file2.txt > mergedfile.txt` will concatenate file1.txt and file2.txt into a unique mergedfile.txt
-        * **Important: file1.txt and file2.txt will not be modified**
+    * `$ cat filename.ext` will display all content frmo filename.ext at the monitor
+    * `$ cat filename.ext | head -20` will display the first 20 lines of filename.ext (useful if filename.ext is too big)
+    * `$ cat filename.ext >> firstfile.ext` will append all content from filename.ext to the end of firstfile.ext
+    * `$ cat file1.ext file2.ext > mergedfile.ext` will concatenate file1.ext and file2.ext into a unique mergedfile.ext
+        * **Important: file1.ext and file2.ext will not be modified**
+* Although the cat command could be used to create an empty file (`$ cat /dev/null > file1.ext`), the command most suited for this action is **touch**: `$ touch file1.ext file2.ext file3.ext` will create three empty files.
